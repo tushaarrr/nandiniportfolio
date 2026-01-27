@@ -316,7 +316,7 @@ const App: React.FC = () => {
                 <StaggeredText text="Ready to Collaborate?" staggerValue={0.05} />
              </h2>
              <p className="text-sm sm:text-base md:text-lg text-slate-400 max-w-xl mx-auto mb-6 sm:mb-10 px-2">
-               I am currently open to opportunities where I can apply my expertise in AI, Data Science, and Cognitive Health technologies.
+               I am currently open to opportunities where I can apply my expertise in AI, Data Science and Data Analytics.
              </p>
              
              <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 md:gap-6 px-2">

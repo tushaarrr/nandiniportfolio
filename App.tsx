@@ -44,7 +44,7 @@ const App: React.FC = () => {
                   I design systems that think with data.
                 </h2>
                 <p className="text-base sm:text-lg md:text-xl font-light text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8 sm:mb-12 px-2">
-                  Founder & Data Scientist bridging the gap between <span className="text-white font-medium">biological signals</span> and <span className="text-white font-medium">machine intelligence</span>.
+                  Data Science & Analytics bridging the gap between <span className="text-white font-medium">biological signals</span> and <span className="text-white font-medium">machine intelligence</span>.
                 </p>
               </FadeInUp>
 
@@ -91,7 +91,7 @@ const App: React.FC = () => {
             <BentoCard 
               className="bg-gradient-to-b from-[#0A0A0A] to-[#0F0F0F] border-l-4 border-l-cyan-500/50" 
               title="Cerebramha" 
-              subtitle="Founder | Data Scientist (Dec 2024 – Present)"
+              subtitle="Founder (April 2025 – Present)"
               tags={["Founder", "MRI Analysis", "Python", "Healthcare AI"]}
               link="https://cerebramha.com"
             >
